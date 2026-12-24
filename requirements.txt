@@ -1,0 +1,10 @@
+# torch: 2.8.0 (CUDA 12.8) for the training of L and S, 2.11.0 (CUDA 13.0) for the training of W and for scoring
+torch
+transformers==5.27.1
+safetensors==0.8.0
+huggingface_hub==2.8.0
+# not pinned in our runs; these were the newest releases on the days of the runs
+bitsandbytes==0.51.0
+accelerate==1.16.0
+tokenizers
+numpy

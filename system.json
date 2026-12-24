@@ -1,0 +1,6 @@
+{"members": [
+  {"name": "L", "kind": "probs", "dir": "out/probs_L.npz", "index": 0},
+  {"name": "S", "kind": "probs", "dir": "out/probs_S.npz", "index": 0},
+  {"name": "W", "kind": "probs", "dir": "out/score_W/probs_p1.npz", "index": 0}
+ ],
+ "bias": [0, 0, 0]}
