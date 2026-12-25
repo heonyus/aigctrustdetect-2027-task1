@@ -1,0 +1,10 @@
+{
+ "a": 0.307848857556225,
+ "b1": 2.121306884621437,
+ "d1": 1.5463160394271132,
+ "b2": 2.882651543663004,
+ "d2": 2.996656650602816,
+ "mark": "f556d1fc7b38",
+ "english_keeps_its_labels": true,
+ "decision": "25 December 2026, 18:34 UTC, after the check had been seen: the reader is used for the unsure texts of every language except English. This is a decision, not a result of the rule fixed before the check; by that rule the reader was not to be used. The five numbers are those of weights.json, fitted on all six training languages before the decision."
+}

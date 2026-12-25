@@ -50,7 +50,8 @@ def main(kind, src, dst):
         assert base['source_sha256'] == TRAIN_SHA
         sp = json.loads((here / 'split.json').read_text())
         code = {g: k for k, n in enumerate(('train', 'dev', 'holdout')) for g in sp[n]}
-        out = set()  # topic_out marked the texts of left-out topics in an earlier experiment; none of the three models uses it
+        sel = json.loads((here / 'topic_holdout.json').read_text())
+        out = {i for t in json.loads((here / 'topics.json').read_text()) for i, c in zip(t['ix'], t['cluster']) if c in sel[t['lang']]}
         texts = [g[c] for g in rows for c in COLS]
         ids, off = enc(tok, texts)
         mi = [i for i, t in enumerate(texts) if MARK.search(t)]

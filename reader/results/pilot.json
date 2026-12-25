@@ -1,0 +1,44 @@
+{
+ "plain": {
+  "mark": "e252bbbbab0c",
+  "answered": 132,
+  "area_R_against_H": 0.936,
+  "log_loss": 0.2947,
+  "largest_number_right": [
+   56,
+   10,
+   49
+  ],
+  "of": [
+   60,
+   12,
+   60
+  ],
+  "slope": 1.67,
+  "offset": 0.99
+ },
+ "examples": {
+  "mark": "f556d1fc7b38",
+  "answered": 132,
+  "area_R_against_H": 0.966,
+  "log_loss": 0.2069,
+  "largest_number_right": [
+   57,
+   12,
+   51
+  ],
+  "of": [
+   60,
+   12,
+   60
+  ],
+  "slope": 2.15,
+  "offset": 1.26
+ },
+ "gain_of_examples": {
+  "log_loss": 0.0877,
+  "standard_error": 0.0305
+ },
+ "use": "examples",
+ "go_on": true
+}

@@ -12,7 +12,7 @@ COLS = ('human_written_text', 'llm_generated_text', 'llm_refined_text')  # label
 NAMES = ('human', 'generated', 'polished')
 SPLIT_SEED = 10010
 
-# Four disjoint ranges (Latin, Arabic, Cyrillic, Han). Diagnostic only.
+# Four disjoint ranges (Latin, Arabic, Cyrillic, Han), used by lang.py.
 RANGES = (r"[a-zA-ZÀ-ÖØ-öø-ÿ]", r"[\u0620-\u064a\u066e-\u06d3]", r"[\u0400-\u052f]", r"[\u3400-\u9fff]")
 PATTERNS = tuple(re.compile(s) for s in RANGES)
 SCRIPTS = ('Latin', 'Arabic', 'Cyrillic', 'Han')

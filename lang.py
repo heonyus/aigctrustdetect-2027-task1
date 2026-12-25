@@ -1,4 +1,4 @@
-"""Rule-based language tag for one text. Diagnostic and split use only. Never an input to a prediction.
+"""Rule-based language tag for one text. The three trained models never see it. The reader uses it: which texts it reads, and the languages of its examples.
 
 Script ranges decide Arabic, Chinese, Russian; Latin languages are decided by counts of frequent function words.
 """

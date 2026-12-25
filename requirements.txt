@@ -8,3 +8,5 @@ bitsandbytes==0.51.0
 accelerate==1.16.0
 tokenizers
 numpy
+# only for the subjects of the training groups in the check of the reader (reader/topics.py)
+scikit-learn==1.10.0

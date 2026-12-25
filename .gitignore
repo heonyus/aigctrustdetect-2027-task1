@@ -6,6 +6,12 @@ run_*/
 second/tok/
 split.json
 split_code.npy
+topics.json
+reader/examples.json
+reader/lists/
+reader/pilot.json
+reader/check.json
+reader/weights.json
 *.npz
 *.pt
 *.zip

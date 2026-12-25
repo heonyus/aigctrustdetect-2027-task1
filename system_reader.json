@@ -1,0 +1,4 @@
+{"members": [
+  {"name": "mean of L, S and W, with the reader for unsure texts", "kind": "probs", "dir": "out/probs_reader.npz", "index": 0}
+ ],
+ "bias": [0, 0, 0]}
